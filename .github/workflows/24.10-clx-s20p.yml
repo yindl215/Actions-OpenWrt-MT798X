@@ -7,7 +7,7 @@ env:
   REPO_URL: https://github.com/Yuzhii0718/immortalwrt-mt798x-6.6-padavanonly
   REPO_BRANCH: openwrt-24.10-6.6
   FEEDS_CONF: feeds.conf.default
-  CONFIG_FILE: 24.10/mt7986-clx-s20p.config
+  CONFIG_FILE: mt6000-24.10.config
   DIY_P1_SH: 24.10/diy-part1.sh
   DIY_P2_SH: 24.10/diy-part2.sh
   DIY_P3_SH: diy-partX.sh
