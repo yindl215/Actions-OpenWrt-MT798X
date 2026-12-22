@@ -100,7 +100,8 @@ git clone --depth=1 https://github.com/eamonxg/luci-app-aurora-config.git packag
 git clone --depth=1 https://github.com/sirpdboy/luci-theme-kucat.git package/custom/luci-theme-kucat
 git clone --depth=1 https://github.com/sirpdboy/luci-app-kucat-config.git package/custom/luci-app-kucat-config
 
-
-# vlmcsd/msd_lite 来源
-git clone --depth=1 https://github.com/kenzok8/small-package.git package/custom/small-package
-
+# vlmcsd/msd_lite 来源 (sparse checkout, 排除 opkg/base-files/dnsmasq/firewall4/nftables/ppp 等冲突目录)                                  
+git clone --depth=1 --filter=blob:none --sparse https://github.com/kenzok8/small-package.git package/custom/small-package                 
+cd package/custom/small-package                                                                                                           
+git sparse-checkout set vlmcsd luci-app-vlmcsd msd_lite luci-app-msd_lite                                                                 
+cd ../.. 
